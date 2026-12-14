@@ -14,9 +14,6 @@ dHVpYzovLzRhYThiNjM5LTIxYWItNDVkZi1hY2YzLTFiOWY5YTYwNWUzNTphbHZpbjk5OTkuY29tQDE5
 ### [订阅地址：]()
 `https://raw.githubusercontent.com/WLget/V2Ray_configs_64/refs/heads/master/ConfigSub_list.txt`
 
-`http://143.246.60.254/sub.txt`
-
-`http://43.155.182.152/sub.txt`
 
 ### [节点复制可用：]()
 `vless://408f08d0-898a-43ab-80b8-574c739ecfb1@198.46.187.31:52001?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=BlGA_6mnhd_yhrrlaD48mnFsp4oZaI-TCC1RNoYSuis&sid=ef48b69e71f89afb&type=tcp&headerType=none#VPS2-Reality
